@@ -57,7 +57,7 @@ class ChallengeParameterToken implements \Neos\Eel\ProtectedContextAwareInterfac
             $this->altchaService->setMinNumber($this->parameters['minNumber']);
         }
         if (!empty($this->parameters['maxNumber'])) {
-            $this->altchaService->setMaxNumber($this->parameters['manNumber']);
+            $this->altchaService->setMaxNumber($this->parameters['maxNumber']);
         }
         if (!empty($this->parameters['expires'])) {
             $this->altchaService->setExpires($this->parameters['expires']);
