@@ -10,6 +10,13 @@ Inspired by [NeosRulez.Neos.Form.AltchaCaptcha](https://github.com/patriceckhart
 This package provides a Fusion Form field, which renders and the captcha. Your form will be protected when using the 
 field in combination with the captcha validator. 
 
+## Compatibility
+
+| Version | Neos  | Neos.Fusion.Form | Branch   |
+|---------|-------|------------------|----------|
+| 1.x     | 9.x   | 3.x              | `main`   |
+| 0.2.x   | 8.3   | 2.x              | `neos-8` |
+
 ## Installation
 
 Networkteam.FusionForm.Altcha is available via packagist. Run `composer require networkteam/fusionform-altcha` to install.
