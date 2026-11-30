@@ -63,7 +63,7 @@ class ChallengeParameterToken implements \Neos\Eel\ProtectedContextAwareInterfac
             $this->altchaService->setExpires($this->parameters['expires']);
         }
         if (!empty($this->parameters['saltLength'])) {
-            $this->altchaService->setExpires($this->parameters['saltLength']);
+            $this->altchaService->setSaltLength($this->parameters['saltLength']);
         }
 
         try {
